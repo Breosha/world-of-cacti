@@ -1,17 +1,104 @@
 
-
-
-
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Learn how cacti thrive, adapt, and flourish in their remarkable desert homes.">
+    <title>About Cacti — The Fascinating World of Cacti</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 <body>
-<header>
-    <nav class="navBar">
-
-    <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a href="gallery.html">Gallery</a></li>
-    </ul>
-</header>
-
-    </body>
+    <header class="site-header">
+        <nav class="nav-bar" aria-label="Main navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" aria-current="page">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="page-width inner-page">
+        <section class="page-heading" aria-labelledby="page-title">
+            <p class="eyebrow">Built for the bright side</p>
+            <h1 id="page-title">Meet the <span>desert originals.</span></h1>
+            <p>Get to know the cactus family, the adaptations that help it thrive, and the habitats these remarkable plants support.</p>
+        </section>
+        <section class="about-grid" aria-label="Cactus facts">
+            <section class="feature-card feature-card-green" aria-labelledby="what-cacti-title">
+                <span class="feature-number">01 / The family</span>
+                <h2 id="what-cacti-title">What Are Cacti?</h2>
+                <p>Cacti are flowering plants in the Cactaceae family. Most are native to the Americas, and many are succulents with thick stems that store water for dry times.</p>
+            </section>
+            <section class="feature-card feature-card-sand" aria-labelledby="adaptations-title">
+                <span class="feature-number">02 / Survival</span>
+                <h2 id="adaptations-title">Unique Adaptations</h2>
+                <p>Fleshy stems hold water; spines, which are modified leaves, offer protection and shade. Shallow roots quickly take up rain, while water-saving growth helps cacti endure desert heat and drought.</p>
+            </section>
+            <section class="feature-card feature-card-rose" aria-labelledby="importance-title">
+                <span class="feature-number">03 / The ecosystem</span>
+                <h2 id="importance-title">Why Cacti Matter</h2>
+                <p>Cacti provide nectar, fruit, and shelter for desert wildlife. They grow in deserts, grasslands, and forests, where their roots help hold soil and their blooms feed pollinators.</p>
+            </section>
+        </section>
+        <section class="species-table-section" aria-labelledby="species-title">
+            <div class="species-table-heading">
+                <p class="eyebrow">A few familiar faces</p>
+                <h2 id="species-title">Cacti at a glance</h2>
+                <p>Heights are approximate mature ranges; size varies with species and growing conditions.</p>
+            </div>
+            <div class="table-scroll" role="region" aria-label="Cactus species comparison table" tabindex="0">
+                <table class="species-table">
+                    <caption>Height and native region of four familiar cacti</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Species</th>
+                            <th scope="col">Average Height</th>
+                            <th scope="col">Native Region</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Saguaro</th>
+                            <td>8–12 m (25–40 ft)</td>
+                            <td>Sonoran Desert of Arizona and Sonora, Mexico</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Barrel Cactus</th>
+                            <td>0.5–1 m (1.5–3 ft)</td>
+                            <td>Central Mexico (golden barrel)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Prickly Pear</th>
+                            <td>0.5–3 m (2–10 ft; varies by species)</td>
+                            <td>Across the Americas, from Canada to South America</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Organ Pipe Cactus</th>
+                            <td>3–7 m (10–23 ft)</td>
+                            <td>Sonoran Desert of southern Arizona and Sonora, Mexico</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="table-hint">Scroll horizontally to view all columns.</p>
+        </section>
+        <section class="about-photo-panel" aria-labelledby="barrel-title">
+            <div class="about-photo-copy">
+                <p class="eyebrow">A closer look</p>
+                <h2 id="barrel-title">The golden barrel</h2>
+                <p>Round, ribbed, and ringed with sunny spines, this desert favorite grows in a sculptural cluster. Select the photo to see more cactus portraits.</p>
+            </div>
+            <figure class="featured-photo">
+                <a class="featured-photo-link" href="gallery.html">
+                    <img src="images/golden-barrel-cacti.png" alt="A group of golden barrel cacti with bright yellow spines gathered close together.">
+                    <span class="photo-link-label">Back to the gallery <span aria-hidden="true">↗</span></span>
+                </a>
+                <figcaption>Golden barrel cacti catching the light.</figcaption>
+            </figure>
+        </section>
+    </main>
+    <footer class="site-footer page-width"></footer>
+</body>
+</html>
