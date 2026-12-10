@@ -1,20 +1,56 @@
-
-
-
-
-
-
-
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Discover the curious beauty, remarkable resilience, and quiet charm of cacti.">
+    <title>The Fascinating World of Cacti</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 <body>
-<header>
-    <nav class="navBar">
-
-    <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a href="gallery.html">Gallery</a></li>
-    </ul>
-</header>
-
-    </body>
+    <header class="site-header">
+        <nav class="nav-bar" aria-label="Main navigation">
+            <ul class="nav-links">
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero page-width" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <h1 id="hero-title">The Fascinating <span>World of Cacti</span></h1>
+                <p class="hero-subtitle">Exploring unique desert plants and their remarkable adaptations</p>
+                <p class="hero-intro">From towering saguaros to tiny flowering varieties, discover how cacti thrive in the world’s driest landscapes.</p>
+                <a class="button" href="about.html">Get to know cacti <span aria-hidden="true">→</span></a>
+            </div>
+        </section>
+        <section class="home-gallery page-width" aria-labelledby="home-gallery-title">
+            <div class="home-gallery-heading">
+                <div>
+                    <p class="eyebrow">Cactus highlights</p>
+                    <h2 id="home-gallery-title">Take a closer look.</h2>
+                </div>
+                <a class="text-link" href="gallery.html">View all three photos <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="home-gallery-grid">
+                <figure class="home-photo-card">
+                    <a class="gallery-image-link" href="gallery.html">
+                        <img src="images/saguaro.jpg" alt="Tall branching Saguaro cacti reach into a bright blue sky.">
+                    </a>
+                    <figcaption class="gallery-caption"><div><h2>Saguaro Cactus</h2><p>A Sonoran desert giant</p></div></figcaption>
+                </figure>
+                <figure class="home-photo-card">
+                    <a class="gallery-image-link" href="about.html">
+                        <img src="images/golden-barrel-cacti.png" alt="Golden barrel cacti grow together, their rounded forms covered in yellow spines.">
+                    </a>
+                    <figcaption class="gallery-caption"><div><h2>Barrel Cactus</h2><p>A compact, water-wise form</p></div></figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer page-width"></footer>
+</body>
+</html>

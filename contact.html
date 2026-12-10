@@ -1,20 +1,53 @@
 
 
-
-
-
-
-
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Get in touch with The Fascinating World of Cacti and share your cactus curiosity.">
+    <title>Contact — The Fascinating World of Cacti</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 <body>
-<header>
-    <nav class="navBar">
-
-    <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a href="gallery.html">Gallery</a></li>
-    </ul>
-</header>
-
-    </body>
+    <header class="site-header">
+        <nav class="nav-bar" aria-label="Main navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="page-width inner-page contact-page">
+        <section class="contact-form-panel" aria-labelledby="contact-form-title">
+            <div class="contact-form-heading">
+                <p class="eyebrow">We’re listening</p>
+                <h1 id="contact-form-title">Contact Us</h1>
+            </div>
+            <form class="contact-form" action="mailto:?subject=Thoughts%20about%20cacti" method="post" enctype="text/plain">
+                <fieldset>
+                    <legend>Send us a note</legend>
+                    <div class="contact-form-grid">
+                        <div class="contact-form-field">
+                            <label for="visitor-name">Name</label>
+                            <input id="visitor-name" name="name" type="text" autocomplete="name" required>
+                        </div>
+                        <div class="contact-form-field">
+                            <label for="visitor-email">Email</label>
+                            <input id="visitor-email" name="email" type="email" autocomplete="email" required>
+                        </div>
+                        <div class="contact-form-field contact-form-field--wide">
+                            <label for="visitor-message">Your thoughts about cacti and desert plants</label>
+                            <textarea id="visitor-message" name="message" rows="5" required></textarea>
+                        </div>
+                    </div>
+                    <button class="button contact-form-submit" type="submit">Send message <span aria-hidden="true">→</span></button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+    <footer class="site-footer page-width"></footer>
+</body>
+</html>

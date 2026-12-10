@@ -1,18 +1,68 @@
 
-
-
-
-
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore the shapes, flowers, and colors of the fascinating cactus family.">
+    <title>Gallery — The Fascinating World of Cacti</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 <body>
-<header>
-    <nav class="navBar">
-
-    <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a href="gallery.html">Gallery</a></li>
-    </ul>
-</header>
-
-    </body>
+    <header class="site-header">
+        <nav class="nav-bar" aria-label="Main navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="page-width inner-page">
+        <section class="page-heading gallery-heading" aria-labelledby="page-title">
+            <p class="eyebrow">A study in shapes and spines</p>
+            <h1 id="page-title">Desert <span>daydreams.</span></h1>
+            <p>Three portraits of desert cacti.</p>
+        </section>
+        <section class="gallery-grid" aria-label="Cactus photo gallery">
+            <figure class="gallery-card gallery-card--barrel">
+                <a class="gallery-image-link" href="about.html">
+                    <img src="images/golden-barrel-cacti.png" alt="A cluster of golden barrel cacti, each covered in long golden spines.">
+                </a>
+                <figcaption class="gallery-caption"><div><h2>Barrel Cactus</h2><p>A sunny little globe</p></div><span>01</span></figcaption>
+            </figure>
+            <figure class="gallery-card gallery-card--saguaro">
+                <a class="gallery-image-link" href="about.html">
+                    <img src="images/saguaro.jpg" alt="Several tall Saguaro cacti rise against a bright blue, cloud-filled sky.">
+                </a>
+                <figcaption class="gallery-caption"><div><h2>Saguaro Cactus</h2><p>The gentle giant</p></div><span>02</span></figcaption>
+            </figure>
+            <figure class="gallery-card gallery-card--prickly">
+                <a class="gallery-image-link" href="contact.html">
+                    <img src="images/prickly-pear.png" alt="Close-up of ripe magenta prickly pear fruits growing on green cactus pads.">
+                </a>
+                <figcaption class="gallery-caption"><div><h2>Prickly Pear Cactus</h2><p>Pads full of personality</p></div><span>03</span></figcaption>
+            </figure>
+        </section>
+        <section class="gallery-video" aria-labelledby="video-title">
+            <div class="gallery-video-copy">
+                <p class="eyebrow">Watch the desert bloom</p>
+                <h2 id="video-title">Time-Lapse: Beautiful Cacti Bloom Before Your Eyes</h2>
+                <p>Watch cactus flowers unfold in time-lapse and discover how their colors, shapes, and brief blooming moments bring the desert to life.</p>
+            </div>
+            <div class="video-embed">
+                <iframe
+                    src="https://www.youtube-nocookie.com/embed/I8W4LyIXINE?rel=0"
+                    title="Time-Lapse: Beautiful Cacti Bloom Before Your Eyes"
+                    loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer page-width"></footer>
+</body>
+</html>
